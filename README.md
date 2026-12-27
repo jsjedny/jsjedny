@@ -10,7 +10,6 @@
 Building apps that feel like magic, powered by Flutter.
 
 I am a passionate Mobile App developer using Flutter with a deep commitment to creating high-performance, cross-platform mobile applications. My expertise lies in building scalable, responsive, and intuitive apps that deliver seamless user experiences on both iOS and Android platforms. With a solid foundation in Dart, Flutter architecture, state management (GetX, Provider), and third-party API integration, I strive to write clean, efficient, and maintainable code that aligns with industry best practices.
-
 <br/>
 
 <h3 align="center">🤝 Connect With Me</h3>
